@@ -749,6 +749,9 @@ h3 {
   display: block;
   transition: transform 0.5s ease;
 }
+.highlight--low img {
+  object-position: center 75%;
+}
 .highlight:hover img {
   transform: scale(1.03);
 }
